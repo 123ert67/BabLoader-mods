@@ -1,0 +1,9 @@
+{
+    "mods" : [
+        {"id" : "main01",
+         "name" : "Claude_Assist",
+         "description" : "Export your game information to let claude help",
+         "version" : "1.0.0",
+         "url" : "place_holder"}
+    ]
+}
