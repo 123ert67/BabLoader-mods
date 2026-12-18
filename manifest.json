@@ -3,7 +3,7 @@
         {"id" : "main01",
          "name" : "Claude_Assist",
          "description" : "Export your game information to let claude help",
-         "version" : "1.0.0",
+         "version" : "1.0.1",
          "url" : "https://github.com/123ert67/BabLoader-mods/releases/download/claude_assist_1.0.0/ClaudeAssist.zip"}
     ]
 }
